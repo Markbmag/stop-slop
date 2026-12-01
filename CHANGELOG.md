@@ -7,7 +7,7 @@
 **Phrases (references/phrases.md)**
 - Throat-clearing: "Here's what I find interesting", "Here's the problem though"
 - Performative emphasis: "creeps in", "I promise", "They exist, I promise"
-- Telling instead of showing: "This is genuinely hard", "This is what leadership actually looks like"
+- Telling instead of showing: "This is genuinely hard", "This is what leadership actually looks like
 
 **Structures (references/structures.md)**
 - Binary contrasts: "Not X. But Y.", "It's not this. It's that.", "stops being X and starts being Y"
