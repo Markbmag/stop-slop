@@ -2,7 +2,7 @@
 
 ## Example 1: Throat-Clearing + Binary Contrast
 
-**Before:**
+**Before:*
 > "Here's the thing: building products is hard. Not because the technology is complex. Because people are complex. Let that sink in."
 
 **After:**
